@@ -7,3 +7,17 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+files = %w[
+  users
+  storys
+  tags
+  story_tags
+  actions
+]
+
+files.each do |file|
+  path = Rails.root.join('db', 'seeds', "#{file}.rb")
+  load path
+  puts "#{file} seed complete"
+end

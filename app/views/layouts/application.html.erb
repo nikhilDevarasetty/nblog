@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "Nblock" %></title>
+    <title><%= content_for(:title) || "Nblog" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -23,6 +23,12 @@
   </head>
 
   <body>
-    <%= yield %>
+    <div id="app" class="app">
+      <%= render  'partials/header' %>
+
+      <div id="content">
+        <%= yield %>
+      </div>
+    </div>
   </body>
 </html>

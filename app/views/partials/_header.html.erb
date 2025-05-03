@@ -1,0 +1,10 @@
+<div class="border-b-2 py-6 px-10 flex justify-between">
+  <section class="flex justify-center gap-20 flex-1 text-3xl">
+    <h2 class="cursor-pointer">Home</h2>
+    <h2 class="cursor-pointer">Tell a story</h2>
+  </section>
+
+  <section class="border w-12 h-12 rounded-4xl text-2xl flex justify-center items-center">
+    <%= current_user&.first_name&.upcase&.first || 'N' %>
+  </section>
+</div>
